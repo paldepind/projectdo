@@ -459,8 +459,6 @@ detect_and_run() {
   try_maven
   try_gradle
   try_lein
-  try_nix_flake
-  try_nix_package
   try_python
   try_gleam
   try_go
@@ -469,6 +467,9 @@ detect_and_run() {
   try_dune
   try_lake
   try_build_script
+  # Very low as might only contain a devshell
+  try_nix_flake
+  try_nix_package
 }
 
 set_project_root() {
